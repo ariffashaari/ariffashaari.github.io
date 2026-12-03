@@ -2,7 +2,8 @@
 
 Laman rasmi Ariff Ashaari | Pengurusan & Perancangan Harta Islam
 
-- /hibah/
+- /hibah/ (penerangan hibah, borang hasrat dibenamkan di hujung halaman)
+- /borang-hibah/ (Borang Hasrat Hibah, halaman penuh; `?embed=1` untuk benam)
 - /al-wasitah/
 - /kerjaya/
 - Kuiz: /semak-pewarisan/ (repositori semak-pewarisan)

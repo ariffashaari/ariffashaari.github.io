@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borang Hasrat Hibah | Mohammad Ariff Ashaari</title>
+<meta name="description" content="Isi hasrat hibah anda. Simpan untuk rujukan sendiri, atau hantar kepada perunding jika anda sudah bersedia.">
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2545;--navy2:#13315C;--gold:#C9A227;--gold2:#E8D48B;--goldbg:#FBF4DC;--cream:#FBF7EE;--ink:#1D1F24;--muted:#5D6270;--line:#E7E1D3;--ok:#1F7A4D;--red:#A33A2A;--wa:#1FA855}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F4F2ED;color:var(--ink);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+.page{max-width:560px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(11,37,69,.06);padding-bottom:30px}
+.embed body{background:#fff}
+.embed .page{box-shadow:none;max-width:none;min-height:0;padding-bottom:0}
+.embed .hero,.embed .foot{display:none}
+.hero{background:var(--navy);color:#fff;padding:28px 22px 22px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border:2px solid rgba(201,162,39,.35);border-radius:50%}
+.hero .k{font-size:12px;letter-spacing:2px;color:var(--gold2);font-weight:700;text-transform:uppercase}
+.hero h1{font-size:28px;line-height:1.15;margin:8px 0 8px}
+.hero p{color:#cfd7e6;margin:0 0 6px;font-size:15px}
+.hero .t{display:inline-block;margin-top:8px;background:rgba(255,255,255,.1);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--gold2)}
+.hero a.back{display:block;margin-top:12px;color:var(--gold2);font-size:13.5px;font-weight:700}
+section{padding:22px;border-bottom:8px solid #F4F2ED}
+h2{font-size:19px;color:var(--navy);margin:0 0 4px;line-height:1.3}
+h2 .ey{display:block;font-size:11.5px;letter-spacing:1.6px;color:var(--gold);text-transform:uppercase;margin-bottom:3px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+label.f{display:block;font-weight:700;color:var(--navy);font-size:14.5px;margin:14px 0 6px}
+label.f small{font-weight:500;color:var(--muted)}
+input[type=text],input[type=number],select,textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--cream);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+.seg{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.seg.three{grid-template-columns:1fr 1fr 1fr}
+.seg button{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 8px;font:inherit;font-size:14.5px;font-weight:600;color:var(--navy);cursor:pointer}
+.seg button.on{background:var(--gold);border-color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cnt{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:6px 8px;background:var(--cream)}
+.cnt button{width:34px;height:34px;border-radius:9px;border:0;background:var(--navy);color:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.cnt span{flex:1;text-align:center;font-weight:800;font-size:18px;color:var(--navy)}
+.grp{margin:16px 0 6px;font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:8px 13px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.on:before{content:"✓ ";color:var(--gold2)}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;background:#fff}
+.card .hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--navy)}
+.card .x{border:0;background:none;color:var(--red);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.card label.f{margin-top:10px}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;margin-top:10px;cursor:pointer}
+.tick input{width:20px;height:20px;accent-color:var(--navy);margin-top:1px;flex:none}
+.add{width:100%;margin-top:12px;background:none;border:1.5px dashed var(--line);border-radius:12px;padding:11px;font:inherit;font-size:14.5px;font-weight:700;color:var(--navy2);cursor:pointer}
+.note{background:#EEF3FA;color:var(--navy2);border-radius:12px;padding:11px 13px;font-size:13.5px;margin-top:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:14px;padding:16px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;background:var(--wa);color:#fff;text-decoration:none}
+.btn svg{width:22px;height:22px;fill:#fff}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.btn.sm{padding:12px;font-size:14.5px}
+.err{display:none;background:#FCEEEC;color:var(--red);border-radius:12px;padding:11px 13px;font-size:14px;font-weight:600;margin-bottom:12px}
+.priv{font-size:13px;color:var(--muted);text-align:center;margin:10px 0 0}
+.foot{padding:4px 22px 0;text-align:center}
+.foot .nm{font-weight:800;color:var(--navy)}
+.foot .r{font-size:13.5px;color:var(--muted)}
+.foot .tag{font-style:italic;color:var(--gold);font-size:14px;margin-top:10px}
+.miss{border-color:var(--red) !important}
+.wg{margin-top:14px}
+.wg .wt{font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.wr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.wr:last-child{border-bottom:0}
+.wr .wl{font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.3}
+.wr .wl small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.mini{display:flex;align-items:center;gap:6px;flex:none}
+.mini button{width:32px;height:32px;border-radius:9px;border:0;background:var(--navy);color:#fff;font-size:17px;font-weight:800;cursor:pointer}
+.mini span{min-width:22px;text-align:center;font-weight:800;color:var(--navy)}
+.yn{display:flex;gap:6px;flex:none}
+.yn button{border:1.5px solid var(--line);background:#fff;border-radius:9px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:700;color:var(--navy);cursor:pointer}
+.yn button.on{background:var(--gold);border-color:var(--gold)}
+.unsure{display:flex;gap:12px;align-items:flex-start;background:var(--goldbg);border:1.5px solid var(--gold2);border-radius:14px;padding:12px 14px;cursor:pointer;margin-bottom:4px}
+.unsure input{width:22px;height:22px;accent-color:var(--navy);flex:none;margin-top:1px}
+.unsure b{color:var(--navy);font-size:15px}
+.unsure small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.lnk{display:block;margin-top:8px;background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--navy);text-decoration:underline;cursor:pointer}
+.subbox{border:1px solid var(--line);background:var(--cream);border-radius:12px;padding:4px 12px 12px;margin-top:12px}
+.subh{font-weight:800;color:var(--navy2);font-size:13.5px;margin-top:8px;text-transform:uppercase;letter-spacing:.8px}
+.subbox input{background:#fff}
+.dt{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--cream);color:var(--ink);min-height:48px}
+.dt:focus{outline:none;border-color:var(--gold)}
+.hintx{font-size:13px;color:var(--muted);margin:6px 0 0}
+/* cadangan awal */
+.rh{font-size:13px;color:var(--muted);font-weight:600;margin:0 0 10px}
+.pick1{background:#FFF4D6;border:1.5px solid var(--gold);color:#5A4708;border-radius:10px;padding:9px 12px;font-size:14px;margin:0 0 10px}
+.opt{border:1.5px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:#fff}
+.opt.hk{border-color:var(--gold);background:#FFFCF2;box-shadow:0 4px 16px rgba(201,162,39,.18)}
+.opt .badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.6px;padding:3px 9px;border-radius:999px;margin-bottom:6px}
+.opt .badge.g{background:var(--gold);color:var(--navy)}
+.opt .badge.s{background:#E9EEF6;color:var(--navy2)}
+.opt .onm{font-size:19px;font-weight:800;color:var(--navy);line-height:1.25}
+.opt .pr{font-size:15px;font-weight:700;color:var(--navy2);margin:4px 0 8px}
+ul.b{padding-left:0;list-style:none;margin:0 0 10px}
+ul.b li{position:relative;padding-left:22px;margin-bottom:6px;font-size:14.5px}
+ul.b li:before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.opt .al{font-size:13.5px;border-radius:10px;padding:8px 10px;margin-bottom:10px}
+.opt .al.r{background:#FCEEEC;color:var(--red)}
+.opt .al.g{background:#E8F5EE;color:var(--ok)}
+.pickbtn{width:100%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:12px;padding:12px;font:inherit;font-weight:800;font-size:14.5px;cursor:pointer}
+.pickbtn.on{background:var(--gold);border-color:var(--gold)}
+.more{display:block;text-align:center;font-size:13.5px;font-weight:700;color:var(--navy2);margin-top:8px;text-decoration:none}
+/* seterusnya */
+.nx{border:1.5px solid var(--line);border-radius:16px;padding:16px;background:#fff;margin-top:12px}
+.nx h3{margin:0 0 4px;font-size:17px;color:var(--navy)}
+.nx p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+.nx.serius{border-color:var(--gold);background:#FFFCF2}
+#seriusBox{display:none;margin-top:6px}
+#rujukan{display:none;margin-top:14px;border:1.5px solid var(--navy);border-radius:16px;padding:16px;background:#fff}
+#rujukan.on{display:block}
+#rujukan h3{margin:0;font-size:18px;color:var(--navy)}
+#rujukan .dm{font-size:12.5px;color:var(--muted);margin:2px 0 6px}
+.rj-sec{margin-top:12px}
+.rj-sec h4{margin:0 0 4px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.rj-sec div{font-size:14.5px;line-height:1.55}
+.rj-note{margin-top:14px;font-size:12.5px;color:var(--muted)}
+.rj-acts{display:grid;gap:8px;margin-top:14px}
+@media print{
+  html,body{background:#fff}
+  body *{visibility:hidden}
+  #rujukan,#rujukan *{visibility:visible}
+  #rujukan{position:absolute;left:0;top:0;width:100%;border:0;display:block}
+  .noprint{display:none !important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <div class="k">Sebelum Sesi Rundingcara</div>
+  <h1>Borang Hasrat Hibah</h1>
+  <p>Isi maklumat ringkas tentang harta dan penerima hibah anda. Anda boleh simpan untuk rujukan sendiri, atau hantar kepada perunding jika anda sudah bersedia.</p>
+  <span class="t">Lebih kurang 3 minit</span>
+  <a class="back" href="/hibah/">← Baca penerangan hibah</a>
+</header>
+
+<section>
+  <h2><span class="ey">Bahagian 1</span>Maklumat Anda</h2>
+  <p class="sub">Anda sebagai pemberi hibah.</p>
+  <label class="f" for="nama">Nama penuh</label>
+  <input type="text" id="nama" autocomplete="name" placeholder="Contoh: Ahmad bin Ali">
+  <div class="row">
+    <div><label class="f" for="umur">Umur</label><input type="number" id="umur" inputmode="numeric" min="18" max="100" placeholder="Contoh: 45"></div>
+    <div><label class="f" for="negeri">Negeri</label><select id="negeri"><option value="">Pilih</option></select></div>
+  </div>
+  <label class="f">Jantina</label>
+  <div class="seg" data-k="jantina"><button data-v="Lelaki">Lelaki</button><button data-v="Perempuan">Perempuan</button></div>
+</section>
+
+<section>
+  <h2><span class="ey">Bahagian 2</span>Keluarga Anda</h2>
+  <p class="sub">Isi waris yang <b>masih hidup</b> sahaja.</p>
+  <label class="unsure"><input type="checkbox" id="tahu"><span><b>Saya tidak pasti siapa waris faraid saya</b><small>Tak mengapa. Perunding akan bantu semak bersama anda semasa rundingcara.</small></span></label>
+  <div id="unsureBox" class="note" style="display:none">Anda boleh teruskan ke bahagian seterusnya. Jika anda tahu sebahagian waris (contohnya bilangan anak), anda masih boleh isi di bawah. <button type="button" class="lnk" id="showAnyway">Isi waris yang saya tahu</button></div>
+  <div id="warisWrap">
+  <div id="waris"></div>
+  <button type="button" class="add" id="wMore">+ Tunjuk waris lain (anak saudara, bapa saudara, sepupu)</button>
+  </div>
+  <label class="f">Ada anak berumur bawah 18 tahun?</label>
+  <div class="seg" data-k="anak18"><button data-v="Ya">Ya</button><button data-v="Tidak">Tidak</button></div>
+  <label class="f">Ada waris yang mungkin tidak bersetuju dengan hibah ini?</label>
+  <div class="seg three" data-k="bantah"><button data-v="Ya">Ya</button><button data-v="Tidak">Tidak</button><button data-v="Tidak pasti">Tidak pasti</button></div>
+</section>
+
+<section>
+  <h2><span class="ey">Bahagian 3</span>Harta Yang Nak Dihibahkan</h2>
+  <p class="sub">Pilih semua yang berkaitan, kemudian isi butiran ringkas.</p>
+  <div id="hPick"></div>
+  <div id="hCards"></div>
+</section>
+
+<section>
+  <h2><span class="ey">Bahagian 4</span>Penerima Hibah</h2>
+  <p class="sub">Siapa yang anda mahu terima harta tersebut?</p>
+  <div id="pList"></div>
+  <button type="button" class="add" id="pAdd">+ Tambah penerima</button>
+</section>
+
+<section>
+  <h2><span class="ey">Bahagian 5</span>Hasrat &amp; Catatan</h2>
+  <label class="f" for="hasrat">Hasrat atau perkara yang anda risaukan <small>(pilihan)</small></label>
+  <textarea id="hasrat" placeholder="Contoh: Saya mahu rumah di Bangi diberi kepada isteri, dan tanah di kampung dibahagi sama rata kepada anak-anak."></textarea>
+  <label class="f" for="catatan">Ada apa-apa lagi yang anda nak kongsi? <small>(pilihan)</small></label>
+  <textarea id="catatan" placeholder="Contoh: Rumah di kampung masih atas nama arwah bapa. Saya juga ada soalan tentang penama KWSP."></textarea>
+</section>
+
+<section id="cadangan">
+  <h2><span class="ey">Cadangan awal</span>Pilihan Untuk Anda</h2>
+  <p class="sub">Dikira daripada maklumat yang anda isi di atas. Ini cadangan awal sahaja. Pilihan muktamad dibuat semasa sesi rundingcara.</p>
+  <div id="cadBox"></div>
+</section>
+
+<section id="seterusnya">
+  <h2><span class="ey">Langkah seterusnya</span>Apa Anda Nak Buat Dengan Maklumat Ini?</h2>
+  <div class="err" id="err"></div>
+
+  <div class="nx">
+    <h3>Untuk rujukan saya sahaja</h3>
+    <p>Dapatkan ringkasan untuk disimpan sendiri. Tiada apa-apa dihantar kepada sesiapa.</p>
+    <button type="button" class="btn line" id="btnRujukan">Simpan ringkasan untuk rujukan saya</button>
+    <div id="rujukan"></div>
+  </div>
+
+  <div class="nx serius">
+    <h3>Saya serius, nak jumpa perunding</h3>
+    <p>Hantar maklumat ini terus kepada Ariff supaya cadangan yang tepat boleh disediakan sebelum sesi rundingcara.</p>
+    <button type="button" class="btn gold" id="btnSerius">Saya serius, teruskan</button>
+    <div id="seriusBox">
+      <label class="f">Cara rundingcara</label>
+      <div class="note" id="remoteNote" style="display:none;margin-top:0;margin-bottom:8px">Untuk Sabah, Sarawak, Labuan dan luar negara, rundingcara dibuat melalui Zoom online sahaja.</div>
+      <div class="seg" data-k="cara"><button data-v="Bersemuka" id="btnBersemuka">Bersemuka</button><button data-v="Zoom online">Zoom online</button></div>
+      <div id="zmBox" style="display:none">
+        <p class="hintx" style="margin-top:12px">Pilih slot Zoom yang masih kosong dalam jadual perunding. Slot yang dipaparkan sentiasa terkini.</p>
+        <a class="btn gold" id="bookBtn" href="https://calendar.app.google/vwSUd6qX38Pw1BRk6" target="_blank" rel="noopener" style="margin-top:10px">Pilih masa Zoom</a>
+        <label class="tick"><input type="checkbox" id="dahTempah"><span>Saya dah tempah slot Zoom</span></label>
+      </div>
+      <div id="bsBox" style="display:none">
+        <label class="f" for="tarikh">Cadangan tarikh <small>(pilihan)</small></label>
+        <input type="date" id="tarikh" class="dt">
+        <label class="f">Masa yang sesuai</label>
+        <div class="seg three" data-k="masa"><button data-v="Pagi">Pagi</button><button data-v="Petang">Petang</button><button data-v="Malam">Malam</button></div>
+        <p class="hintx">Tarikh dan masa ini cadangan sahaja. Perunding akan hubungi anda melalui WhatsApp atau telefon untuk menetapkan tarikh, masa dan lokasi perjumpaan.</p>
+      </div>
+      <div class="note">Lebih selesa bercakap? Selepas tekan <b>Hantar</b>, WhatsApp akan terbuka. Terus hantar <b>voice note</b> di situ.</div>
+      <button class="btn" id="go" style="margin-top:14px"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.99 1.37-.51.05-1.15.22-3.87-.81-3.27-1.29-5.36-4.64-5.52-4.86-.16-.22-1.32-1.76-1.32-3.35 0-1.6.84-2.38 1.13-2.71.3-.33.65-.41.86-.41l.62.01c.2.01.47-.08.73.56.27.65.92 2.24 1 2.4.08.16.13.35.03.57-.1.22-.16.35-.32.54-.16.19-.34.42-.48.56-.16.16-.33.34-.14.66.19.33.84 1.39 1.81 2.25 1.24 1.11 2.29 1.45 2.62 1.61.33.16.52.14.71-.08.19-.22.82-.96 1.04-1.29.22-.33.44-.27.73-.16.3.11 1.89.89 2.21 1.05.33.16.54.24.62.38.08.13.08.78-.17 1.48z"/></svg>Hantar ke WhatsApp Perunding</button>
+    </div>
+  </div>
+  <p class="priv">Maklumat anda tidak disimpan di laman ini. Ia hanya dihantar jika anda sendiri tekan <b>Send</b> di WhatsApp.</p>
+</section>
+
+<div class="foot">
+  <div class="nm">Mohammad Ariff Ashaari</div>
+  <div class="r">Perunding Pewarisan Harta Islam · 012-638 0217</div>
+  <p class="tag">Rancang kerana sayang. Insya Allah, jika anda rancang, anda tenang, keluarga senang.</p>
+  <p style="margin:14px 0 0;font-size:12px;color:var(--muted)">© 2026 Mohammad Ariff Ashaari. Hak cipta terpelihara. Kandungan ini tidak boleh disalin atau diedarkan semula tanpa kebenaran.</p>
+</div>
+</div>
+
+<script>
+const WA='60126380217';
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const rm=n=>'RM'+n.toLocaleString('en-MY',{minimumFractionDigits:0,maximumFractionDigits:2});
+const NEGERI=['Johor','Kedah','Kelantan','Melaka','Negeri Sembilan','Pahang','Perak','Perlis','Pulau Pinang','Sabah','Sarawak','Selangor','Terengganu','WP Kuala Lumpur','WP Labuan','WP Putrajaya','Luar negara'];
+$('negeri').innerHTML+=NEGERI.map(n=>'<option>'+n+'</option>').join('');
+
+/* ---------- pilihan butang ---------- */
+const V={};
+document.querySelectorAll('.seg[data-k]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{V[g.dataset.k]=b.dataset.v;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));g.classList.remove('miss');}));
+/* ---------- waris ---------- */
+/* t: n = bilangan, y = ya/tidak; x: tunjuk dalam "waris lain" sahaja; sex: hanya untuk jantina pemberi */
+const W=[
+ {g:'Pasangan',i:[
+  {k:'isteri',l:'Isteri',t:'n',max:4,sex:'Lelaki'},
+  {k:'suami',l:'Suami',t:'y',sex:'Perempuan'}]},
+ {g:'Ibu bapa, datuk dan nenek',i:[
+  {k:'bapa',l:'Bapa',t:'y'},{k:'ibu',l:'Ibu',t:'y'},
+  {k:'datuk',l:'Datuk',s:'bapa kepada bapa',t:'y'},
+  {k:'nenekb',l:'Nenek sebelah bapa',t:'y'},
+  {k:'neneki',l:'Nenek sebelah ibu',t:'y'}]},
+ {g:'Anak, cucu dan cicit',i:[
+  {k:'al',l:'Anak lelaki',t:'n'},{k:'ap',l:'Anak perempuan',t:'n'},
+  {k:'alal',l:'Cucu lelaki',s:'anak lelaki kepada anak lelaki',t:'n'},
+  {k:'apal',l:'Cucu perempuan',s:'anak perempuan kepada anak lelaki',t:'n'},
+  {k:'alalal',l:'Cicit lelaki',s:'melalui anak lelaki dan cucu lelaki',t:'n',x:1},
+  {k:'apalal',l:'Cicit perempuan',s:'melalui anak lelaki dan cucu lelaki',t:'n',x:1}]},
+ {g:'Adik-beradik',i:[
+  {k:'sibl',l:'Saudara lelaki seibu sebapa',s:'adik-beradik kandung lelaki',t:'n'},
+  {k:'sibp',l:'Saudara perempuan seibu sebapa',s:'adik-beradik kandung perempuan',t:'n'},
+  {k:'sbl',l:'Saudara lelaki sebapa',s:'bapa sama, ibu berlainan',t:'n'},
+  {k:'sbp',l:'Saudara perempuan sebapa',s:'bapa sama, ibu berlainan',t:'n'},
+  {k:'sil',l:'Saudara lelaki seibu',s:'ibu sama, bapa berlainan',t:'n'},
+  {k:'sip',l:'Saudara perempuan seibu',s:'ibu sama, bapa berlainan',t:'n'}]},
+ {g:'Waris lain',x:1,i:[
+  {k:'asibl',l:'Anak saudara lelaki',s:'anak lelaki kepada saudara lelaki seibu sebapa',t:'n'},
+  {k:'asbl',l:'Anak saudara lelaki',s:'anak lelaki kepada saudara lelaki sebapa',t:'n'},
+  {k:'siblb',l:'Bapa saudara',s:'saudara lelaki seibu sebapa kepada bapa',t:'n'},
+  {k:'sblb',l:'Bapa saudara',s:'saudara lelaki sebapa kepada bapa',t:'n'},
+  {k:'asiblb',l:'Sepupu lelaki',s:'anak lelaki bapa saudara seibu sebapa',t:'n'},
+  {k:'asblb',l:'Sepupu lelaki',s:'anak lelaki bapa saudara sebapa',t:'n'},
+  {k:'sibldatuk',l:'Datuk saudara',s:'saudara lelaki seibu sebapa kepada datuk',t:'n'},
+  {k:'sbldatuk',l:'Datuk saudara',s:'saudara lelaki sebapa kepada datuk',t:'n'},
+  {k:'alsibldatuk',l:'Anak lelaki datuk saudara',s:'datuk saudara seibu sebapa',t:'n'},
+  {k:'alsbldatuk',l:'Anak lelaki datuk saudara',s:'datuk saudara sebapa',t:'n'}]},
+];
+const WV={};let wMore=false;
+function drawW(){
+  const sex=V.jantina;
+  $('waris').innerHTML=W.filter(g=>!g.x||wMore).map(g=>{
+    const items=g.i.filter(it=>(!it.x||wMore)&&(!it.sex||!sex||it.sex===sex));
+    if(!items.length)return '';
+    return '<div class="wg"><div class="wt">'+g.g+'</div>'+items.map(it=>'<div class="wr"><div class="wl">'+it.l+(it.s?'<small>'+it.s+'</small>':'')+'</div>'+
+      (it.t==='n'?'<div class="mini" data-w="'+it.k+'" data-max="'+(it.max||20)+'"><button type="button" data-d="-1">−</button><span>'+(WV[it.k]||0)+'</span><button type="button" data-d="1">+</button></div>'
+               :'<div class="yn" data-w="'+it.k+'"><button type="button" data-v="Ya"'+(WV[it.k]==='Ya'?' class="on"':'')+'>Ada</button><button type="button" data-v="Tidak"'+(WV[it.k]==='Tidak'?' class="on"':'')+'>Tiada</button></div>')+'</div>').join('')+'</div>';}).join('');
+  $('waris').querySelectorAll('.mini').forEach(m=>m.querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=m.dataset.w;WV[k]=Math.max(0,Math.min(+m.dataset.max,(WV[k]||0)+ +b.dataset.d));m.querySelector('span').textContent=WV[k];}));
+  $('waris').querySelectorAll('.yn').forEach(m=>m.querySelectorAll('button').forEach(b=>b.onclick=()=>{WV[m.dataset.w]=b.dataset.v;m.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));}));
+  $('wMore').textContent=wMore?'− Sembunyikan waris lain':'+ Tunjuk waris lain (cicit, anak saudara, bapa saudara, sepupu)';
+}
+$('wMore').onclick=()=>{wMore=!wMore;drawW();};
+let showAnyway=false;
+function syncTahu(){const u=$('tahu').checked;$('unsureBox').style.display=u?'':'none';$('warisWrap').style.display=(!u||showAnyway)?'':'none';$('showAnyway').style.display=showAnyway?'none':'';}
+$('tahu').onchange=()=>{if(!$('tahu').checked)showAnyway=false;syncTahu();};
+$('showAnyway').onclick=()=>{showAnyway=true;syncTahu();};
+
+document.querySelectorAll('.seg[data-k=jantina] button').forEach(b=>b.addEventListener('click',()=>drawW()));
+function warisLines(){
+  const out=[];const sex=V.jantina;
+  W.forEach(g=>g.i.forEach(it=>{if(it.sex&&sex&&it.sex!==sex)return;const v=WV[it.k];
+    const lbl=it.l+(it.s&&/saudara|sepupu|datuk saudara|cucu|cicit/i.test(it.l)?' ('+it.s+')':'');
+    if(it.t==='n'&&v>0)out.push('• '+lbl+': '+v);
+    if(it.t==='y'&&v)out.push('• '+lbl+': '+(v==='Ya'?'Ada':'Tiada'));}));
+  return out;
+}
+
+/* ---------- harta ---------- */
+const H=[
+ {g:'Hartanah & Kenderaan',i:[['hartanah','Rumah / tanah / bangunan'],['kenderaan','Kenderaan']]},
+ {g:'Simpanan & Akaun',i:[['bank','Akaun bank'],['bersama','Akaun bersama'],['th','Tabung Haji'],['asnb','ASNB (ASB, ASM dll)'],['ahb','Amanah Hartanah Bumiputera'],['bsn','Sijil Simpanan Premium BSN'],['emasakaun','Akaun pelaburan emas']]},
+ {g:'Pelaburan & Saham',i:[['ut','Saham amanah (unit trust)'],['cds','Saham Bursa (CDS)'],['koop','Saham koperasi / Bank Rakyat'],['pm','Pelaburan mandat'],['pe','Private equity']]},
+ {g:'Perlindungan & Barang Berharga',i:[['takaful','Takaful'],['kemas','Barang kemas / jongkong emas']]},
+ {g:'Perniagaan',i:[['syarikat','Saham syarikat'],['lain','Lain-lain']]},
+];
+const NAME={};H.forEach(g=>g.i.forEach(([k,n])=>NAME[k]=n));
+const HINT={hartanah:'Contoh: Rumah teres di Bangi, Selangor',kenderaan:'Contoh: Toyota Vios 2020',bank:'Contoh: Akaun simpanan Bank Islam',bersama:'Contoh: Akaun bersama dengan isteri',th:'Contoh: Akaun Tabung Haji sendiri',asnb:'Contoh: ASB',kemas:'Contoh: Gelang dan rantai emas, disimpan di rumah',syarikat:'Contoh: 50% saham Syarikat ABC Sdn Bhd',lain:'Nyatakan jenis harta'};
+const sel=[];const HD={};
+function drawPick(){
+  $('hPick').innerHTML=H.map(g=>'<div class="grp">'+g.g+'</div><div class="chips">'+g.i.map(([k,n])=>'<button type="button" class="chip'+(sel.includes(k)?' on':'')+'" data-k="'+k+'">'+n+'</button>').join('')+'</div>').join('');
+  $('hPick').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const k=b.dataset.k;const i=sel.indexOf(k);if(i<0){sel.push(k);HD[k]=HD[k]||{geran:1};}else sel.splice(i,1);drawPick();drawCards();});
+}
+const MULTI={hartanah:{unit:'hartanah',label:'Bilangan hartanah / geran',hint:'Contoh: Rumah teres di Bangi, Selangor',loan:true},kenderaan:{unit:'kenderaan',label:'Bilangan kenderaan',hint:'Contoh: Toyota Vios 2020',loan:true}};
+function syncItems(d){d.items=d.items||[];while(d.items.length<d.geran)d.items.push({});d.items.length=d.geran;}
+function fieldsHTML(k,o,idx,hint,loan){
+  let h='<label class="f">Butiran ringkas <small>(pilihan)</small></label><input type="text" data-f="butir" data-i="'+idx+'" value="'+esc(o.butir||'')+'" placeholder="'+hint+'">';
+  h+='<label class="f">Anggaran nilai (RM) <small>(pilihan)</small></label><input type="text" inputmode="numeric" data-f="nilai" data-i="'+idx+'" value="'+esc(o.nilai||'')+'" placeholder="Contoh: 450,000">';
+  if(loan)h+='<label class="f">Masih dalam pinjaman bank?</label><div class="seg" data-p="'+idx+'"><button type="button" data-v="Ya"'+(o.pinjam==='Ya'?' class="on"':'')+'>Ya</button><button type="button" data-v="Tidak"'+(o.pinjam==='Tidak'?' class="on"':'')+'>Tidak</button></div>';
+  return h;
+}
+function drawCards(){
+  $('hCards').innerHTML=sel.map(k=>{const d=HD[k];const M=MULTI[k];let h='<div class="card" data-k="'+k+'"><div class="hd"><span>'+NAME[k]+'</span><button type="button" class="x">Buang</button></div>';
+    if(M){syncItems(d);
+      h+='<label class="f">'+M.label+'</label><div class="cnt"><button type="button" data-g="-1">−</button><span>'+d.geran+'</span><button type="button" data-g="1">+</button></div>';
+      h+=d.items.map((o,i)=>'<div class="subbox"><div class="subh">'+(M.unit==='hartanah'?'Hartanah':'Kenderaan')+' '+(i+1)+'</div>'+fieldsHTML(k,o,i,M.hint,M.loan)+'</div>').join('');
+    }else{
+      h+=fieldsHTML(k,d,-1,HINT[k]||'Contoh: nama institusi atau jenis',false);
+    }
+    return h+'</div>';}).join('');
+  $('hCards').querySelectorAll('.card').forEach(c=>{const k=c.dataset.k,d=HD[k];const tgt=i=>(+i<0?d:d.items[+i]);
+    c.querySelector('.x').onclick=()=>{sel.splice(sel.indexOf(k),1);drawPick();drawCards();};
+    c.querySelectorAll('input[data-f]').forEach(inp=>inp.oninput=()=>{tgt(inp.dataset.i)[inp.dataset.f]=inp.value;});
+    c.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{d.geran=Math.max(1,Math.min(30,d.geran+ +b.dataset.g));drawCards();});
+    c.querySelectorAll('[data-p]').forEach(sg=>sg.querySelectorAll('button').forEach(b=>b.onclick=()=>{tgt(sg.dataset.p).pinjam=b.dataset.v;sg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));}));
+  });
+}
+
+/* ---------- penerima ---------- */
+const HUB=['Isteri','Suami','Anak','Cucu','Ibu','Bapa','Adik-beradik','Anak angkat','Saudara lain','Bukan ahli keluarga','Institusi (masjid, sekolah, yayasan)'];
+const NONWARIS=['Anak angkat','Bukan ahli keluarga','Institusi (masjid, sekolah, yayasan)'];
+const P=[];
+function addP(){P.push({nama:'',hub:'',b18:false,oku:false});drawP();}
+function drawP(){
+  $('pList').innerHTML=P.map((p,i)=>'<div class="card" data-i="'+i+'"><div class="hd"><span>Penerima '+(i+1)+'</span>'+(P.length>1?'<button type="button" class="x">Buang</button>':'')+'</div>'
+    +'<label class="f">Hubungan dengan anda</label><select data-f="hub"><option value="">Pilih</option>'+HUB.map(h=>'<option'+(p.hub===h?' selected':'')+'>'+h+'</option>').join('')+'</select>'
+    +'<label class="f">Nama <small>(pilihan)</small></label><input type="text" data-f="nama" value="'+esc(p.nama)+'" placeholder="Contoh: Siti binti Ahmad">'
+    +'<label class="tick"><input type="checkbox" data-f="b18"'+(p.b18?' checked':'')+'><span>Berumur bawah 18 tahun</span></label>'
+    +'<label class="tick"><input type="checkbox" data-f="oku"'+(p.oku?' checked':'')+'><span>OKU (tidak waras akal fikiran)</span></label></div>').join('');
+  $('pList').querySelectorAll('.card').forEach(c=>{const p=P[+c.dataset.i];
+    const x=c.querySelector('.x');if(x)x.onclick=()=>{P.splice(+c.dataset.i,1);drawP();};
+    c.querySelector('[data-f=hub]').onchange=e=>{p.hub=e.target.value;e.target.classList.remove('miss');};
+    c.querySelector('[data-f=nama]').oninput=e=>p.nama=e.target.value;
+    c.querySelector('[data-f=b18]').onchange=e=>p.b18=e.target.checked;
+    c.querySelector('[data-f=oku]').onchange=e=>p.oku=e.target.checked;});
+}
+$('pAdd').onclick=addP;
+
+/* ---------- cadangan awal ---------- */
+const SIT={a:'ada waris faraid bawah 18 tahun',b:'penerima hibah bawah 18 tahun',c:'penerima hibah OKU',d:'penerima hibah bukan waris',e:'risau ada waris yang akan membantah'};
+function sitList(){
+  const s=[];
+  if(V.anak18==='Ya')s.push('a');
+  if(P.some(p=>p.b18))s.push('b');
+  if(P.some(p=>p.oku))s.push('c');
+  if(P.some(p=>NONWARIS.includes(p.hub)))s.push('d');
+  if(V.bantah==='Ya')s.push('e');
+  return s;
+}
+const HK_PTS=[
+  '<b>Waris tidak keluar duit untuk mahkamah.</b> Kos guaman pengesahan hibah sehingga Mahkamah Rayuan Syariah ditanggung sepenuhnya.',
+  '<b>Hibah anda dipertahankan</b> jika ada waris yang membantah.',
+  'Satu salinan dokumen disimpan di <b>bilik kebal Wasiyyah</b>.',
+  'Perubahan dokumen <b>tanpa caj</b>.',
+  'Perunding uruskan semuanya. Tiada had bilangan hartanah.',
+  'Wajib bersama Al-Wasitah, supaya urusan pusaka selesai sehingga akhir.',
+  'Ansuran sehingga 7 tahun, bergantung kepada jumlah sebut harga (umur 60 tahun ke bawah).'
+];
+/* Suis promo Pra Hibah Hartanah RM499. Promo tamat 30 Nov 2026. Tukar kepada true jika dibuka semula. */
+const PROMO_AKTIF=false;
+function plan(){
+  const S=sitList(),krit=S.length>0,sitTxt=S.map(z=>SIT[z]).join(', ');
+  const rumah=sel.includes('hartanah'),saham=sel.includes('syarikat'),lain=sel.some(k=>k!=='hartanah'&&k!=='syarikat');
+  const hkAlert=krit
+    ?['g','<b>Paling sesuai untuk situasi anda</b> ('+sitTxt+'). Situasi ini berkemungkinan memerlukan pengesahan hibah di Mahkamah Syariah, dan hanya Hibah Komprehensif yang menanggung kos guamannya.']
+    :['g','Walaupun tiada situasi kritikal sekarang, keadaan keluarga boleh berubah. Hibah Komprehensif memastikan waris tidak dibebankan jika pengesahan hibah diperlukan nanti.'];
+  const praAlert=krit?['r','Situasi anda berkemungkinan memerlukan pengesahan hibah. Dengan Pra Hibah, kos guaman ditanggung oleh waris.']:null;
+  const G=[];
+  if(rumah){
+    const g=HD.hartanah.geran,items=HD.hartanah.items||[];
+    const praAsas=g<=3?2100:g<=5?2900:g<=7?3700:g<=9?4500:5800;
+    const ada=items.some(o=>o.pinjam==='Ya'),bebas=items.length>0&&items.every(o=>o.pinjam==='Tidak');
+    const pb=rm(praAsas*1.08),pbh=rm((praAsas+500)*1.08);
+    const harga=g+' geran: '+(ada?'<b>'+pbh+'</b> (ada hartanah dalam pinjaman)':bebas?'<b>'+pb+'</b> (bebas hutang)':'<b>'+pb+'</b> (bebas hutang) atau <b>'+pbh+'</b> (masih berhutang)')+', termasuk SST';
+    const o=[];
+    if(PROMO_AKTIF){
+      const lebih=g>10;
+      o.push({id:'promo-rumah',nama:'Pra Hibah Hartanah RM499',badge:['g','PROMO'],harga:lebih?'Promo ini untuk sehingga 10 hartanah sahaja':'RM499 x '+g+' geran = <b>'+rm(499*g)+'</b> (termasuk SST)',
+        pts:['Anda sendiri muat naik geran','Anda sendiri isi maklumat pemberi dan penerima hibah','Akad hibah melalui aplikasi UsraHDD sahaja','Kos pengesahan hibah dan guaman ditanggung oleh penerima hibah'],alert:praAlert,link:'prahibah'});
+    }
+    o.push({id:'pra-rumah',nama:'Pra Hibah Hartanah',badge:['s','PERUNDING UNTUK ANDA'],harga:harga,
+      pts:['Perunding uruskan dokumen, geran dan maklumat untuk anda','Akad hibah secara fizikal, Zoom, atau aplikasi UsraHDD','Ansuran sehingga 3 tahun (umur 60 tahun ke bawah)','Dokumen disimpan oleh pemberi dan penerima hibah (Wasiyyah simpan jika melanggan Al-Wasitah atau bayar simpanan)','Tukar dokumen: RM702 (termasuk SST)','Kos pengesahan hibah tidak termasuk, ditanggung oleh waris','Boleh naik taraf ke Hibah Komprehensif'],alert:praAlert,link:'prahibah'});
+    o.push({id:'hk-rumah',nama:'Hibah Komprehensif Hartanah',badge:['g','★ PERLINDUNGAN PALING LENGKAP'],hk:true,pts:HK_PTS,alert:hkAlert,link:'komprehensif'});
+    G.push({id:'rumah',title:'Rumah / tanah · '+g+' geran',pick1:true,opts:o});
+  }
+  if(saham){
+    G.push({id:'saham',title:'Saham syarikat',pick1:true,opts:[
+      {id:'pra-saham',nama:'Pra Hibah Saham Syarikat',badge:['s','PERUNDING UNTUK ANDA'],
+        pts:['Perunding uruskan dokumen untuk anda','Akad hibah secara fizikal, Zoom, atau aplikasi UsraHDD','Ansuran sehingga 3 tahun (umur 60 tahun ke bawah)','Tukar dokumen: RM702 (termasuk SST)','Kos pengesahan hibah tidak termasuk, ditanggung oleh waris','Boleh naik taraf ke Hibah Komprehensif'],alert:praAlert,link:'prahibah'},
+      {id:'hk-saham',nama:'Hibah Komprehensif Saham Syarikat',badge:['g','★ PERLINDUNGAN PALING LENGKAP'],hk:true,pts:HK_PTS.filter((_,i)=>i!==4).concat(['Perunding uruskan semuanya untuk anda']),alert:hkAlert,link:'komprehensif'}]});
+  }
+  if(lain){
+    G.push({id:'lain',title:'Harta lain',opts:[
+      {id:'pra-lain',nama:'Pra Hibah',badge:['s','UNTUK KENDERAAN, EMAS, ASB, TABUNG HAJI, AKAUN BANK, SAHAM AMANAH'],
+        pts:['Perunding uruskan dokumen untuk anda','Akad hibah secara fizikal, Zoom, atau aplikasi UsraHDD','Ansuran sehingga 3 tahun (umur 60 tahun ke bawah)','Tukar dokumen: RM702 (termasuk SST)','Kos pengesahan hibah tidak termasuk, ditanggung oleh waris'],
+        alert:krit?['r','Situasi anda berkemungkinan memerlukan pengesahan hibah. Bincang dengan perunding tentang kos pengesahan untuk harta ini.']:null,link:'prahibah'}]});
+  }
+  return {S,krit,sitTxt,G};
+}
+const PICK={};
+function pickedList(pl){
+  const out=[];
+  pl.G.forEach(g=>{const id=PICK[g.id];const o=g.opts.find(x=>x.id===id);if(o)out.push({g:g,o:o});});
+  return out;
+}
+function renderCadangan(){
+  const box=$('cadBox');
+  if(!sel.length){box.innerHTML='<div class="note" style="margin-top:0">Pilih harta di Bahagian 3 untuk melihat cadangan awal.</div>';return;}
+  const pl=plan();
+  let h='';
+  if(pl.krit)h+='<div class="note" style="margin-top:0;margin-bottom:12px;background:#FCEEEC;color:var(--red)">Situasi yang dikesan: <b>'+esc(pl.sitTxt)+'</b>. Ini berkemungkinan memerlukan pengesahan hibah di mahkamah.</div>';
+  else if(V.bantah==='Tidak pasti')h+='<div class="note" style="margin-top:0;margin-bottom:12px">Anda tidak pasti sama ada ada waris yang akan membantah. Perkara ini akan disemak bersama perunding.</div>';
+  pl.G.forEach(g=>{
+    h+='<div class="grp">'+esc(g.title)+'</div>';
+    if(g.pick1)h+='<div class="pick1">☝️ Boleh tandakan <b>satu</b> pilihan yang paling menarik minat anda. Ia hanya cadangan awal.</div>';
+    g.opts.forEach(o=>{
+      const on=PICK[g.id]===o.id;
+      h+='<div class="opt'+(o.hk?' hk':'')+'">'
+        +(o.badge?'<span class="badge '+o.badge[0]+'">'+o.badge[1]+'</span>':'')
+        +'<div class="onm">'+o.nama+'</div>'
+        +(o.harga?'<div class="pr">'+o.harga+'</div>':'')
+        +'<ul class="b">'+o.pts.map(p=>'<li>'+p+'</li>').join('')+'</ul>'
+        +(o.alert?'<div class="al '+o.alert[0]+'">'+o.alert[1]+'</div>':'')
+        +'<button type="button" class="pickbtn'+(on?' on':'')+'" data-g="'+g.id+'" data-id="'+o.id+'">'+(on?'✓ Pilihan saya':'Saya tertarik dengan pilihan ini')+'</button>'
+        +'<a class="more" target="_top" href="/hibah/#'+o.link+'">Baca butiran penuh →</a></div>';
+    });
+  });
+  box.innerHTML=h;
+  box.querySelectorAll('.pickbtn').forEach(b=>b.onclick=()=>{const g=b.dataset.g,id=b.dataset.id;PICK[g]=PICK[g]===id?undefined:id;renderCadangan();});
+}
+let rcT;
+['click','input','change'].forEach(ev=>document.addEventListener(ev,()=>{clearTimeout(rcT);rcT=setTimeout(renderCadangan,0);},true));
+
+/* ---------- ringkasan dan mesej ---------- */
+function sections(mode){
+  const R=[];const pl=plan();
+  const kv=(k,v)=>(v!==undefined&&v!=='')?k+': '+v:null;
+  R.push({h:'MAKLUMAT SAYA',l:[kv('Nama',$('nama').value.trim()),kv('Umur',$('umur').value),kv('Jantina',V.jantina),kv('Negeri',$('negeri').value)].filter(Boolean)});
+  const wl=warisLines(),wll=[];
+  if($('tahu').checked)wll.push('• Saya TIDAK PASTI siapa waris faraid saya. Mohon bantuan semakan.'+(wl.length?' Yang saya tahu:':''));
+  if(wl.length)wl.forEach(x=>wll.push(x));else if(!$('tahu').checked)wll.push('• Belum diisi');
+  [kv('Anak bawah 18 tahun',V.anak18),kv('Waris mungkin tidak bersetuju',V.bantah)].filter(Boolean).forEach(x=>wll.push(x));
+  R.push({h:'WARIS YANG MASIH HIDUP',l:wll});
+  const desc=o=>{const x=[];if(o.butir&&o.butir.trim())x.push(o.butir.trim());if(o.nilai&&o.nilai.trim())x.push('anggaran RM'+o.nilai.trim().replace(/^RM\s*/i,''));if(o.pinjam)x.push(o.pinjam==='Ya'?'masih dalam pinjaman':'tiada pinjaman');return x;};
+  const hl=[];
+  sel.forEach((k,i)=>{const d=HD[k];const M=MULTI[k];
+    if(M){syncItems(d);hl.push((i+1)+'. '+NAME[k]+' ('+d.geran+' '+M.unit+')');d.items.forEach((o,j)=>{const x=desc(o);hl.push('   '+(M.unit==='hartanah'?'Hartanah':'Kenderaan')+' '+(j+1)+(x.length?': '+x.join(', '):''));});}
+    else{const x=desc(d);hl.push((i+1)+'. '+NAME[k]+(x.length?' ('+x.join(', ')+')':''));}
+  });
+  R.push({h:'HARTA YANG NAK DIHIBAHKAN',l:hl});
+  const pl2=[];
+  P.filter(p=>p.hub).forEach((p,i)=>{const x=[];if(p.b18)x.push('bawah 18 tahun');if(p.oku)x.push('OKU');pl2.push((i+1)+'. '+p.hub+(p.nama.trim()?' - '+p.nama.trim():'')+(x.length?' ('+x.join(', ')+')':''));});
+  R.push({h:'PENERIMA HIBAH',l:pl2});
+  if(pl.krit)R.push({h:'SITUASI YANG DIKESAN',l:pl.S.map(z=>'• '+SIT[z])});
+  const pk=pickedList(pl);
+  const pkl=[];
+  if(pk.length)pk.forEach(x=>pkl.push('• '+x.g.title.split(' · ')[0]+': '+x.o.nama));
+  else if(pl.G.length)pkl.push('• Belum pasti, mohon cadangan');
+  if(pkl.length)R.push({h:mode==='wa'?'PILIHAN AWAL SAYA':'PILIHAN AWAL SAYA (cadangan awal sahaja)',l:pkl});
+  if(mode==='ref'){
+    const cl=[];
+    pl.G.forEach(g=>cl.push('• '+g.title.split(' · ')[0]+': '+g.opts.map(o=>o.nama).join(' atau ')));
+    if(pl.krit)cl.push('• Situasi anda berkemungkinan memerlukan pengesahan hibah. Hibah Komprehensif memberi perlindungan paling lengkap (kos guaman pengesahan ditanggung).');
+    if(cl.length)R.push({h:'CADANGAN AWAL',l:cl});
+  }
+  const hs=$('hasrat').value.trim();if(hs)R.push({h:'HASRAT',l:[hs]});
+  if(mode==='wa'){
+    const rl=[kv('Cara',V.cara)].filter(Boolean);
+    if(V.cara==='Zoom online')rl.push('Slot Zoom: '+($('dahTempah').checked?'Sudah ditempah melalui page tempahan':'Belum ditempah'));
+    if(V.cara==='Bersemuka'){const tv=$('tarikh').value;if(tv){const dd=new Date(tv+'T00:00:00');rl.push('Cadangan tarikh: '+dd.toLocaleDateString('ms-MY',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' (perlu disahkan)');}if(V.masa)rl.push('Masa sesuai: '+V.masa);}
+    R.push({h:'RUNDINGCARA',l:rl});
+  }
+  const ct=$('catatan').value.trim();if(ct)R.push({h:'CATATAN TAMBAHAN',l:[ct]});
+  return R;
+}
+function toText(R,mode){
+  const L=[];
+  if(mode==='wa'){L.push('Assalamualaikum Tuan Ariff, saya nak buat hibah. Ini maklumat saya:');L.push('');}
+  else{L.push('RINGKASAN HASRAT HIBAH SAYA');L.push(new Date().toLocaleDateString('ms-MY',{day:'numeric',month:'long',year:'numeric'}));L.push('');}
+  R.forEach((s,i)=>{if(i)L.push('');L.push(mode==='wa'?'*'+s.h+'*':s.h);s.l.forEach(x=>L.push(x));});
+  if(mode==='ref'){L.push('');L.push('Cadangan awal sahaja, bukan sebut harga rasmi. Keputusan muktamad dibuat selepas sesi rundingcara.');}
+  return L.join('\n');
+}
+function toHTML(R){
+  return R.map(s=>'<div class="rj-sec"><h4>'+esc(s.h)+'</h4><div>'+s.l.map(x=>esc(x).replace(/^ {3}/,'&nbsp;&nbsp;&nbsp;')).join('<br>')+'</div></div>').join('');
+}
+
+/* ---------- semak dan hantar ---------- */
+function check(){
+  const miss=[];
+  const need=(ok,el,label)=>{if(!ok){miss.push(label);if(el)el.classList.add('miss');}else if(el)el.classList.remove('miss');};
+  need($('nama').value.trim(),$('nama'),'nama');
+  need(+$('umur').value>=18,$('umur'),'umur');
+  need(sel.length,null,'sekurang-kurangnya satu harta');
+  need(P.some(p=>p.hub),null,'hubungan penerima hibah');
+  P.forEach((p,i)=>{const s=document.querySelector('#pList .card[data-i="'+i+'"] [data-f=hub]');if(s&&!p.hub)s.classList.add('miss');});
+  return miss;
+}
+/* skrol: dalam iframe, minta halaman induk yang skrol; berdiri sendiri, skrol biasa */
+function go(el,block){
+  if(window.parent!==window){
+    const r=el.getBoundingClientRect();
+    parent.postMessage({borangHibahScroll:{y:r.top+window.scrollY,h:r.height,block:block||'start'}},'*');
+  }else el.scrollIntoView({behavior:'smooth',block:block||'start'});
+}
+function showErr(miss){
+  const e=$('err');
+  if(!miss.length){e.style.display='none';return false;}
+  e.style.display='block';e.textContent='Sila lengkapkan: '+miss.join(', ')+'.';go(e,'center');return true;
+}
+function copyText(t){
+  if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t);
+  return new Promise((res,rej)=>{const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?res():rej();}catch(e){rej(e);}a.remove();});
+}
+$('btnRujukan').onclick=()=>{
+  if(showErr(check()))return;
+  const R=sections('ref'),txt=toText(R,'ref');
+  const dt=new Date().toLocaleDateString('ms-MY',{day:'numeric',month:'long',year:'numeric'});
+  $('rujukan').innerHTML='<h3>Ringkasan Hasrat Hibah Saya</h3><div class="dm">'+esc(dt)+'</div>'+toHTML(R)
+    +'<div class="rj-note">Cadangan awal sahaja, bukan sebut harga rasmi. Keputusan muktamad dibuat selepas sesi rundingcara.</div>'
+    +'<div class="rj-acts noprint"><button type="button" class="btn line sm" id="rjSalin">Salin ringkasan</button>'
+    +(navigator.share?'<button type="button" class="btn line sm" id="rjKongsi">Kongsi atau hantar kepada diri sendiri</button>':'')
+    +'<button type="button" class="btn line sm" id="rjCetak">Cetak atau simpan sebagai PDF</button></div>';
+  $('rujukan').classList.add('on');
+  $('rjSalin').onclick=()=>{copyText(txt).then(()=>{$('rjSalin').textContent='✓ Disalin';}).catch(()=>{$('rjSalin').textContent='Tidak dapat salin, sila tahan dan pilih teks';});};
+  if($('rjKongsi'))$('rjKongsi').onclick=()=>{navigator.share({title:'Ringkasan Hasrat Hibah',text:txt}).catch(()=>{});};
+  $('rjCetak').onclick=()=>window.print();
+  go($('rujukan'),'start');
+};
+$('btnSerius').onclick=()=>{
+  const b=$('seriusBox');const open=b.style.display==='block';
+  b.style.display=open?'none':'block';
+  $('btnSerius').textContent=open?'Saya serius, teruskan':'Tutup';
+  syncCara();
+  if(!open)go($('btnSerius'),'start');
+};
+$('go').onclick=()=>{
+  if(showErr(check()))return;
+  const a=document.createElement('a');a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(toText(sections('wa'),'wa'));a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+};
+
+/* ---------- cara rundingcara ---------- */
+const REMOTE=['Sabah','Sarawak','WP Labuan','Luar negara'];
+function syncCara(){
+  const remote=REMOTE.includes($('negeri').value);
+  $('remoteNote').style.display=remote?'':'none';
+  $('btnBersemuka').style.display=remote?'none':'';
+  const seg=document.querySelector('.seg[data-k=cara]');seg.style.gridTemplateColumns=remote?'1fr':'';
+  if(remote&&V.cara!=='Zoom online'){V.cara='Zoom online';seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.v==='Zoom online'));}
+  $('zmBox').style.display=V.cara==='Zoom online'?'':'none';
+  $('bsBox').style.display=V.cara==='Bersemuka'?'':'none';
+}
+$('negeri').addEventListener('change',syncCara);
+document.querySelectorAll('.seg[data-k=cara] button').forEach(b=>b.addEventListener('click',syncCara));
+syncCara();
+drawW();drawPick();addP();renderCadangan();
+{const t=new Date();t.setDate(t.getDate()+1);const z=n=>String(n).padStart(2,'0');$('tarikh').min=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate());}
+
+/* ---------- benam dalam halaman lain: laras tinggi iframe ---------- */
+function postH(){if(window.parent!==window)parent.postMessage({borangHibahH:document.body.offsetHeight},'*');}
+if(window.ResizeObserver)new ResizeObserver(postH).observe(document.body);
+window.addEventListener('load',postH);
+</script>
+</body>
+</html>
