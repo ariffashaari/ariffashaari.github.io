@@ -11,7 +11,7 @@
 :root{--navy:#0B2545;--navy2:#13315C;--gold:#C9A227;--gold2:#E8D48B;--goldbg:#FBF4DC;--cream:#FBF7EE;--ink:#1D1F24;--muted:#5D6270;--line:#E7E1D3;--ok:#1F7A4D;--red:#A33A2A;--wa:#1FA855;
 --intan:#0E8C8C;--mutiara:#1E9E6A;--berlian:#B8930F;--silver:#6B7280;--goldpk:#A87A12}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:58px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F4F2ED;color:var(--ink);font-size:16.5px;line-height:1.65;-webkit-text-size-adjust:100%}
 a{color:inherit}
 .page{max-width:560px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(11,37,69,.06)}
@@ -34,9 +34,9 @@ a{color:inherit}
 .btn.wa{background:var(--wa);color:#fff;flex:1}
 .btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);flex:1}
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:9px 12px}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:9px 10px}
 nav::-webkit-scrollbar{display:none}
-nav a{display:inline-block;font-size:13px;font-weight:600;color:var(--navy2);text-decoration:none;padding:6px 12px;border-radius:999px;background:#F1EEE6;margin-right:6px}
+nav a{display:inline-block;font-size:13px;font-weight:600;color:var(--navy2);text-decoration:none;padding:6px 12px;border-radius:999px;background:#F1EEE6}
 /* sections */
 section{padding:28px 22px;border-bottom:8px solid #F4F2ED}
 h2{font-size:23px;line-height:1.25;color:var(--navy);margin:0 0 14px;font-weight:800}
@@ -246,12 +246,11 @@ th.promo-col{background:#8C6508 !important;color:#fff}
   <div class="by">Disediakan oleh<b>Mohammad Ariff Ashaari</b>Perunding Pewarisan Harta Islam</div>
   <div class="herobtn">
     <a class="btn gold" href="#daftar">Daftar PROSPER</a>
-    <a class="btn line wa-link" href="#hubungi">WhatsApp</a>
   </div>
 </header>
 
 <nav>
-  <a href="#prosper">PROSPER</a><a href="#masalah">Masalahnya</a><a href="#kerja">Apa Kerjanya</a><a href="#beza">Kenapa Berbeza</a><a href="#cerita">Cerita Saya</a><a href="#bonus">Bonus</a><a href="#sesuai">Siapa Sesuai</a><a href="#faq">Soalan Lazim</a><a href="#daftar">Daftar</a>
+  <a href="#masalah">Masalahnya</a><a href="#kerja">Apa Kerjanya</a><a href="#cerita">Cerita Saya</a><a href="#bonus">Bonus</a><a href="#faq">Soalan Lazim</a><a href="#daftar">Daftar</a>
 </nav>
 
 <section id="prosper">
@@ -263,7 +262,6 @@ th.promo-col{background:#8C6508 !important;color:#fff}
       <li>Sesi maklumat, <b>bukan sesi jualan</b>. Tiada komitmen untuk hadir.</li>
       <li>Percuma</li>
       <li>Melalui Zoom. Sesi fizikal biasanya diadakan setahun sekali.</li>
-      <li>Tempat terhad, daftar awal</li>
     </ul>
     <a class="btn gold" href="#daftar" id="pbtn">Daftar untuk sesi akan datang</a>
     <a class="bl" href="#bonus">🎁 Bonus eksklusif bernilai RM2,999 untuk yang menyertai team saya →</a>
@@ -331,7 +329,7 @@ th.promo-col{background:#8C6508 !important;color:#fff}
     <h3>Dalam PROSPER, anda akan tahu:</h3>
     <ul class="b">
       <li>Bagaimana perunding menjana pendapatan, termasuk pendapatan yang berulang setiap bulan</li>
-      <li>Berapa kos untuk bermula, dan bagaimana caranya</li>
+      <li>Gambaran penuh bagaimana anda boleh bermula sebagai perunding, langkah demi langkah</li>
       <li>Bagaimana sehari bekerja seorang perunding</li>
       <li>Sama ada kerjaya ini sesuai dengan anda</li>
     </ul>
@@ -351,7 +349,7 @@ th.promo-col{background:#8C6508 !important;color:#fff}
   <details class="imp"><summary>Perlu ada latar belakang guaman atau kewangan?</summary><div class="in"><p>Tidak. Anda akan belajar semua yang diperlukan. Latar belakang hartanah, guaman, kewangan, takaful atau insurans hanyalah satu kelebihan.</p></div></details>
   <details class="imp"><summary>Berapa banyak masa perlu diperuntukkan?</summary><div class="in"><p>Berapa banyak masa yang anda ada? Anda yang tentukan. Lebih banyak masa anda peruntukkan, lebih cepat anda terbang.</p></div></details>
   <details class="imp"><summary>Ada latihan?</summary><div class="in"><p>Ada. Anda akan dibimbing bersama team, yang turut mempunyai peguam sivil dan syariah untuk membantu anda mendalami perkara berkaitan.</p></div></details>
-  <details class="imp"><summary>Ada kos untuk menjadi perunding?</summary><div class="in"><p>Semuanya diterangkan sepenuhnya dalam PROSPER, termasuk kos dan cara untuk bermula.</p></div></details>
+  <details class="imp"><summary>Ada kos untuk menjadi perunding?</summary><div class="in"><p>Ada kos permulaan, termasuk lesen dan latihan asas. Jumlahnya dijelaskan dengan jelas dalam PROSPER sebelum anda membuat keputusan.</p></div></details>
   <details class="imp"><summary>Bonus kelas media sosial untuk semua yang hadir PROSPER?</summary><div class="in"><p>Tidak. Bonus ini khas untuk mereka yang mendaftar sebagai perunding di bawah team saya.</p></div></details>
   <details class="imp"><summary>PROSPER ada bayaran?</summary><div class="in"><p>Tidak. PROSPER percuma dan tiada komitmen. Ia sesi maklumat, bukan sesi jualan.</p></div></details>
   <details class="imp"><summary>Saya duduk jauh. Boleh sertai?</summary><div class="in"><p>Boleh. PROSPER diadakan melalui Zoom, jadi anda boleh sertai dari mana-mana, termasuk Sabah dan Sarawak. Sesi fizikal biasanya diadakan setahun sekali.</p></div></details>
@@ -370,9 +368,10 @@ th.promo-col{background:#8C6508 !important;color:#fff}
         <div class="num">44K+<small>pengikut TikTok saya</small></div>
         <span class="go">Lihat akaun →</span>
       </a>
+      <p>Kesemua 26 kelas ini bernilai RM2,999. Sebagai ahli team saya, anda mendapatnya percuma.</p>
       <h4>Antara kelas yang anda akan ikuti</h4>
       <ul class="b"><li>Bank Content</li><li>TikTok Mastery</li><li>Facebook Mastery</li><li>Instagram Mastery</li><li>Threads</li><li>…dan banyak lagi, termasuk kelas tambahan dari semasa ke semasa</li></ul>
-      <p><b>Format:</b> kelas live dan rakaman. Tak sempat hadir? Tonton semula bila-bila masa.</p>
+      <p><b>Format:</b> video kelas yang saya sediakan semasa mentoring.</p>
       <p><b>Siapa mentornya?</b> Dibimbing oleh mentor media sosial yang saya sendiri belajar dan labur dengannya. Namanya hanya didedahkan kepada ahli team.</p>
       <p class="elig">Layak untuk mereka yang mendaftar sebagai perunding di bawah team saya sahaja.</p>
     </div>
