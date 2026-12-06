@@ -11,7 +11,7 @@
 :root{--navy:#0B2545;--navy2:#13315C;--gold:#C9A227;--gold2:#E8D48B;--goldbg:#FBF4DC;--cream:#FBF7EE;--ink:#1D1F24;--muted:#5D6270;--line:#E7E1D3;--ok:#1F7A4D;--red:#A33A2A;--wa:#1FA855;
 --intan:#0E8C8C;--mutiara:#1E9E6A;--berlian:#B8930F;--silver:#6B7280;--goldpk:#A87A12}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:58px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F4F2ED;color:var(--ink);font-size:16.5px;line-height:1.65;-webkit-text-size-adjust:100%}
 a{color:inherit}
 .page{max-width:560px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(11,37,69,.06)}
@@ -34,9 +34,9 @@ a{color:inherit}
 .btn.wa{background:var(--wa);color:#fff;flex:1}
 .btn.line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);flex:1}
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:9px 12px}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:9px 10px}
 nav::-webkit-scrollbar{display:none}
-nav a{display:inline-block;font-size:13px;font-weight:600;color:var(--navy2);text-decoration:none;padding:6px 12px;border-radius:999px;background:#F1EEE6;margin-right:6px}
+nav a{display:inline-block;font-size:13px;font-weight:600;color:var(--navy2);text-decoration:none;padding:6px 12px;border-radius:999px;background:#F1EEE6}
 /* sections */
 section{padding:28px 22px;border-bottom:8px solid #F4F2ED}
 h2{font-size:23px;line-height:1.25;color:var(--navy);margin:0 0 14px;font-weight:800}
@@ -161,7 +161,7 @@ tr:nth-child(even) td:not(:first-child){background:#FCFBF8}
 </header>
 
 <nav>
-  <a href="#apa">Apa Itu</a><a href="#cabaran">Cabaran</a><a href="#kategori">Jenis Pusaka</a><a href="#bantu">Manfaat</a><a href="#cari">Cari Pakej</a><a href="#pakej">Pakej</a><a href="#banding">Perbandingan</a><a href="#sekarang">Kenapa Sekarang</a><a href="#penting">Perkara Penting</a><a href="#hubungi">Hubungi</a>
+  <a href="#apa">Apa Itu</a><a href="#cabaran">Cabaran</a><a href="#cari">Cari Pakej</a><a href="#pakej">Pakej</a><a href="#banding">Perbandingan</a><a href="#hubungi">Hubungi</a>
 </nav>
 
 <section id="apa">
