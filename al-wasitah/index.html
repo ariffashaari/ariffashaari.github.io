@@ -425,6 +425,28 @@ tr:nth-child(even) td:not(:first-child){background:#FCFBF8}
   <details class="imp"><summary>Akaun Tabarru’</summary><div class="in"><p>Sebahagian daripada fi disumbangkan ke dalam Akaun Tabarru’ sebagai derma ikhlas tanpa balasan, bertujuan membantu pelanggan lain melalui konsep ta’awun. Dana ini hanya digunakan bagi menampung kos pengurusan selepas kematian pelanggan.</p></div></details>
 </section>
 
+<section id="minat">
+  <style>
+  #minat h2{margin:0 0 6px}
+  #minat .lf{width:100%;padding:13px;border:1.5px solid var(--line);border-radius:12px;font:15px inherit;font-family:inherit;margin-top:10px;background:#fff;color:var(--ink)}
+  #minat .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  #minat .pd{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--muted);margin-top:12px}
+  #minat .pd input{margin-top:3px;flex:none}
+  #minat .btn{width:100%;margin-top:12px}
+  #minat .lm{font-size:14px;color:var(--navy2);margin-top:10px;min-height:20px}
+  </style>
+  <h2>Mahu saya hubungi anda?</h2>
+  <p>Pilihan sahaja. Isi butiran di bawah dan saya akan hubungi anda untuk konsultasi percuma.</p>
+  <input class="lf" id="lfn" placeholder="Nama" autocomplete="name">
+  <input class="lf" id="lft" type="tel" inputmode="tel" autocomplete="tel" placeholder="No. telefon, contoh 0123456789">
+  <select class="lf" id="lfh"><option value="">Harta utama yang ingin dirancang</option><option>Rumah atau tanah</option><option>Akaun bank dan simpanan</option><option>KWSP, Tabung Haji atau ASNB</option><option>Perniagaan atau saham</option><option>Beberapa jenis harta</option><option>Belum pasti</option></select>
+  <select class="lf" id="lfm"><option value="">Bila anda mahu mula?</option><option>Sekarang</option><option>Dalam 3 bulan</option><option>Sekadar nak tahu dulu</option></select>
+  <input class="hp" id="lfw" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label class="pd"><input type="checkbox" id="lfp"><span>Saya bersetuju Ariff Ashaari menyimpan nama, no. telefon, jenis harta dan masa mula yang saya pilih di halaman ini, untuk menghubungi saya tentang perancangan harta. Maklumat ini hanya digunakan oleh Ariff dan pasukannya untuk tujuan itu.</span></label>
+  <button class="btn gold" id="lfb" type="button">Hantar kepada Ariff</button>
+  <div class="lm" id="lfmsg"></div>
+</section>
+
 <section id="hubungi" class="contact">
   <h2>Hubungi Perunding Anda Untuk Konsultasi Percuma</h2>
   <p>Kami sedia membantu anda memilih pakej yang paling sesuai mengikut situasi dan nilai harta anda. Konsultasi adalah percuma dan tanpa sebarang komitmen.</p>
@@ -508,6 +530,26 @@ document.querySelectorAll('#fUmur button').forEach(b=>b.onclick=()=>{
   drawHarta();result();
 });
 drawHarta();
+</script>
+<script>
+(function(){
+var URL_="https://script.google.com/macros/s/AKfycbzbiyjWNcgZV61bmlDTZMiZ-MBNxV_tUNfaDj9PuJxhnxRZnl3-ymuZ4IVP7ka5Sr3L/exec",PG="alwasitah",SRC="";
+try{var x=(new URLSearchParams(location.search).get("s")||"").toLowerCase();if(/^[a-z0-9]{1,20}$/.test(x))SRC=x;}catch(e){}
+var sent=false,b=document.getElementById("lfb"),m=document.getElementById("lfmsg");
+if(!b)return;
+b.addEventListener("click",function(){
+  if(sent)return;
+  var nama=document.getElementById("lfn").value.trim(),tel=document.getElementById("lft").value.replace(/[^0-9]/g,""),h=document.getElementById("lfh").value,mu=document.getElementById("lfm").value;
+  if(!nama){m.textContent="Sila isi nama.";return;}
+  if(!/^(60|0)1\d{8,9}$/.test(tel)){m.textContent="No. telefon tidak sah. Contoh: 0123456789.";return;}
+  if(!h||!mu){m.textContent="Sila pilih harta utama dan bila anda mahu mula.";return;}
+  if(!document.getElementById("lfp").checked){m.textContent="Sila tanda persetujuan di atas dahulu.";return;}
+  b.disabled=true;m.textContent="Menghantar, mohon tunggu beberapa saat...";
+  fetch(URL_,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({nama:nama,telefon:tel,s:SRC,halaman:PG,jenisHarta:h,bilaMula:mu,jawapan:{},persetuju:true,laman_web:document.getElementById("lfw").value})})
+  .then(function(r){return r.json();}).then(function(j){if(!j||!j.ok)throw 0;sent=true;b.style.display="none";m.textContent="Terima kasih. Saya akan hubungi anda. Anda juga boleh terus WhatsApp saya di bawah.";})
+  .catch(function(){b.disabled=false;m.textContent="Tidak dapat hantar sekarang. Sila guna butang WhatsApp di bawah.";});
+});
+})();
 </script>
 </body>
 </html>
